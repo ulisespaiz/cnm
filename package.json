@@ -24,9 +24,9 @@
   },
   "homepage": "https://github.com/ulisespaiz/cnm#readme",
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@fontsource-variable/geist": "^5.3.0",
-    "astro": "^7.3.5"
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/geist": "^5.3.1",
+    "astro": "^7.5.0"
   },
   "private": true,
   "type": "module",
@@ -34,10 +34,10 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
+    "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "1.63.0",
-    "@types/node": "^24.19.2",
-    "typescript": "~6.0.3"
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "~7.0.2"
   }
 }
